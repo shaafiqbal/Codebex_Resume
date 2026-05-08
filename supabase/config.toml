@@ -1,0 +1,4 @@
+project_id = "jbruwkjvjnsznrtdbzop"
+
+[functions.ai-resume]
+verify_jwt = true
